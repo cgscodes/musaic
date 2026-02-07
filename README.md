@@ -1,0 +1,3 @@
+API Keys:
+Last.fm: b9e48679fc282d14a704c27dc2a1e0b7
+Shared Secret: a4412bc70682da2c9015b72380c1fcf5
